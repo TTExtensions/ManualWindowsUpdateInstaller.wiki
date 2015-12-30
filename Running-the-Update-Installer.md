@@ -1,7 +1,5 @@
 # How to build and run the Manual Update Installer
 
-If you just want to download and run the Manual Update Installer, please follow these steps.
-
 Because the Manual Update Installer is distributed only in source code form but not in binary form (.EXE), you need to **build** the tool before you can run it. This is however not as hard as it sounds:
 
 1. You will need to install the following build tools for .NET 4.6. If you have already done this before on your computer (or you have Visual Studio 2015 installed), please skip to step 2.
