@@ -11,7 +11,7 @@ Because the Manual Update Installer is distributed only in source code form but 
 
 1. Download the [Manual Update Installer as ZIP file](https://github.com/TTExtensions/ManualWindowsUpdateInstaller/archive/master.zip) and extract it.<br>
 
-1. Open the extracted folder and double-click on the **BUILD** script file.
+1. Open the extracted folder and double-click on the **BUILD**.cmd script file.
 
 1. A console window should pop up displaying the build status. Please wait until it shows "Build successful".
 
